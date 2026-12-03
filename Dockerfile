@@ -15,7 +15,9 @@ RUN go mod download
 COPY . .
 RUN make build
 
-FROM alpine:3.24.4
+FROM alpine:latest
+
+RUN apk upgrade --no-cache zlib
 
 COPY --from=xk6-client-tracing-build /opt/xk6-client-tracing/k6-tracing /k6-tracing
 COPY ./examples/template/template.js /example-script.js
