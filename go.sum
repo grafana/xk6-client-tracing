@@ -137,8 +137,8 @@ go.opentelemetry.io/collector/config/configauth v1.72.0 h1:FbrN0qSeA4K9GeaLdEuBw
 go.opentelemetry.io/collector/config/configauth v1.72.0/go.mod h1:GQqluh4vzvchqYtgCitlewujwrHvZPzLCGcHkgobQwc=
 go.opentelemetry.io/collector/config/configcompression v1.72.0 h1:LO66oeZoa6Sm6oiNxyyRBF5v+BI5WODZmpQ03HaWhZs=
 go.opentelemetry.io/collector/config/configcompression v1.72.0/go.mod h1:SyPEhp8hwY8Yxuxbet2AIFDRYIEKl+tn5/jKnWtV1y0=
-go.opentelemetry.io/collector/config/configgrpc v1.70.0 h1:5y+nnrrutRvfOhrPJI+2qaS+hMK8RjzTjlRXleLYDec=
-go.opentelemetry.io/collector/config/configgrpc v1.70.0/go.mod h1:KPVYHwshLZ2rjJxOejm9Ur3D44YYUgx++fqvoEuqwyg=
+go.opentelemetry.io/collector/config/configgrpc v1.71.0 h1:SfQGMhnoBzRRqnFmFNpQg9PF5BE+qz6SyAgT/CyheI8=
+go.opentelemetry.io/collector/config/configgrpc v1.71.0/go.mod h1:iZNRabV1wzrMSPYwqIZZ/NEV7O15xOYYKMCdTXDMEBI=
 go.opentelemetry.io/collector/config/confighttp v1.72.0 h1:w2q1fi2zRBivk4m4TiUb9oXuizl+F7IWytRx8wlJG1w=
 go.opentelemetry.io/collector/config/confighttp v1.72.0/go.mod h1:7/HubLWpdaGOGBdZn4e1Y81qNa4Ade1lbVvouWY4jbM=
 go.opentelemetry.io/collector/config/configmiddleware v1.72.0 h1:18CisQ8An2fz45SVLsGML/E8qAf2DtDgsl5zWly60+k=
@@ -201,10 +201,10 @@ go.opentelemetry.io/collector/internal/testutil v0.166.0 h1:mLGz8ZitS2fx52+Sk60+
 go.opentelemetry.io/collector/internal/testutil v0.166.0/go.mod h1:VkCqiUejvrsdqGEOGJkVPnjde+R8se+aVXcbR6teGWM=
 go.opentelemetry.io/collector/pdata v1.72.0 h1:F0+hRg/NDxU6CR8uBbkpfk9wjpfrlmSPOqtNN1izuNY=
 go.opentelemetry.io/collector/pdata v1.72.0/go.mod h1:c2hWgmQKKz8h5yIeK1sMIKvqsqQ5BmAeFTpjIS64Qa4=
-go.opentelemetry.io/collector/pdata/pprofile v0.164.0 h1:ZUhW1jNHZiujUXu42MW4ph/DqDj8NT53Qq/Nzc4R6lY=
-go.opentelemetry.io/collector/pdata/pprofile v0.164.0/go.mod h1:B5ubqU/p2EdV1IwT2BLCFbzHXnjZ742GnFVMhEtIM50=
-go.opentelemetry.io/collector/pdata/testdata v0.164.0 h1:CrffOdngyD3s2JeRv14xa1rgvwa5uGifIsbM00ZOZxY=
-go.opentelemetry.io/collector/pdata/testdata v0.164.0/go.mod h1:asfXFk8FX00QQ3PVqQ/JJFjTX2pemSbM9jYGvgAGPaM=
+go.opentelemetry.io/collector/pdata/pprofile v0.165.0 h1:f3ck50XbrrzuYFbQedzVGaSm4cgunc6yDsvIO17u2jY=
+go.opentelemetry.io/collector/pdata/pprofile v0.165.0/go.mod h1:Y2cX6KJo98pxqOeLdTeIn1lIbh+FFsIPtp7BUo91zfo=
+go.opentelemetry.io/collector/pdata/testdata v0.165.0 h1:lz/Qz9P/Jpx/wLGBDjyq4VSQDVU2/vouafF2RcWKUds=
+go.opentelemetry.io/collector/pdata/testdata v0.165.0/go.mod h1:JrWyCieu6vo258ZRs8Epqmb9maLWyWHaFcH28DNC+4o=
 go.opentelemetry.io/collector/pdata/xpdata v0.164.0 h1:L+IRe9bH0fBkd+s56yf6oMurDWTkeWAkwxOkJz+4ndI=
 go.opentelemetry.io/collector/pdata/xpdata v0.164.0/go.mod h1:i9DyMV7TNRSktkuM9wYp6dFQvrylSnUGthlCrrMjZVs=
 go.opentelemetry.io/collector/pipeline v1.70.0 h1:jo9xgCZCUtLkiWhMm6pkNCalWUZNwuD+Olxak7K2wFw=
@@ -217,8 +217,8 @@ go.opentelemetry.io/collector/receiver/receivertest v0.164.0 h1:4ehKgtHDal2sMgDX
 go.opentelemetry.io/collector/receiver/receivertest v0.164.0/go.mod h1:5zh7Zh3lR5L8chpy6F5kFNEnvqgp8r0iq+roDMFuFEM=
 go.opentelemetry.io/collector/receiver/xreceiver v0.164.0 h1:I44nT+Z2l79Fb7DcG7KXYbECNT1+6YEg0B5IUJfJsrA=
 go.opentelemetry.io/collector/receiver/xreceiver v0.164.0/go.mod h1:rLsMQA83jKqDbxP3SsOpSrkLxpDQLHM3K7fFFh2Bh8E=
-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.70.0 h1:oECp5f+hN7nkwjU/8BxQ/q23bGPb8FIrD839owX222E=
-go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.70.0/go.mod h1:DqEFwLumhzMBDQv9PcWbyoDxHI/4lAk6CM4nJBH39sc=
+go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0 h1:Tq+E65HaNbZTeqcLw6QUhsV+/EIWdkfUH2CQzcrlE5M=
+go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0/go.mod h1:A+EVhDakAj1waJBPhmTszZaSr08ww8MRRKy1nB1rqck=
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0 h1:LxwW/9ctSCv+QkE/cLR7M91ZIkXNMqJtEMi1vCw9U8s=
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0/go.mod h1:tOsftB4SslBwwErVEPaenU2RpThXWPIU8DoJHEC4dyw=
 go.opentelemetry.io/otel v1.47.0 h1:j7ALJ/zgkS7Z6aeJW09p8VC9804bC+PpeTfCD4XPnOM=
