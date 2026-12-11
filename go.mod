@@ -2,7 +2,7 @@ module github.com/grafana/xk6-client-tracing
 
 go 1.27
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 tool (
 	golang.org/x/tools/cmd/goimports
