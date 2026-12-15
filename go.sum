@@ -129,8 +129,6 @@ go.k6.io/k6/v2 v2.4.0 h1:zsvC1IfpF4TQ4XXSgMVltgWsyAVjImYwtGKYbNa8yqo=
 go.k6.io/k6/v2 v2.4.0/go.mod h1:BdRkaOye1MZariGLujwb9qyLsZkfrLxc/XYm6YZ1GuA=
 go.opentelemetry.io/auto/sdk v1.2.2 h1:ErNn7NW2t1F9CFBLb9iyPMyLRbcEd07l5m/StCe9AEE=
 go.opentelemetry.io/auto/sdk v1.2.2/go.mod h1:Ca3X8ec6gdTYjAirla//dnp05ECtQPfN4Ut74OJLVsQ=
-go.opentelemetry.io/collector v0.162.0 h1:dJZqd0ma/BW7lgJkMGuBGeEg72WjLfCPv9YKS8Uye2s=
-go.opentelemetry.io/collector v0.162.0/go.mod h1:mgavHnQvFpRWacnJ0wo7JTJK8xz1ubGVx6NEEToc8GE=
 go.opentelemetry.io/collector/client v1.73.0 h1:Sw0WRjxSz+M0AN3yZDELN6AMNYTg3lj3COfncUqw3w4=
 go.opentelemetry.io/collector/client v1.73.0/go.mod h1:+ZOhbQZXovJIrrNGa3d4qOSZMJm02bAfUqtJkfbjAEI=
 go.opentelemetry.io/collector/component v1.73.0 h1:agYdiZHiuxgYUHXQuNdJ+IrkZgDwGy4JiX1ocbCzwvU=
@@ -203,6 +201,8 @@ go.opentelemetry.io/collector/featuregate v1.73.0 h1:bWcLFafHukeQREP8pxl7vYyC/Sd
 go.opentelemetry.io/collector/featuregate v1.73.0/go.mod h1:dRYifiJa2vQ6LWpPwHny4mL82mnGWsWEVeVWw+DhYJw=
 go.opentelemetry.io/collector/internal/componentalias v0.167.0 h1:aeRL+sXs4TMoFzth6xHStnSz2D4n6QGqXGQXmU9lgc4=
 go.opentelemetry.io/collector/internal/componentalias v0.167.0/go.mod h1:mnE0EjVbcwVLma5jvn8se3uuROtw1qh+iRScPWuLdwM=
+go.opentelemetry.io/collector/internal/statusutil v0.167.0 h1:d+Ui7K/rXgSJNwH3o310vZlsMHMiV0qZ++gMCzEt4pc=
+go.opentelemetry.io/collector/internal/statusutil v0.167.0/go.mod h1:XYE1fCaJAMWb3/bp5/JFYHGyPQwmzCE4YPKMOb2zheA=
 go.opentelemetry.io/collector/internal/telemetry v0.167.0 h1:qdzhCTath8T1UJf/LZ9b4Gl0zWBjRLG/50bjAaKMotk=
 go.opentelemetry.io/collector/internal/telemetry v0.167.0/go.mod h1:vjmL/u69ba6+zPYOY18elFJGEwFDNva+6FiFHRn6lx0=
 go.opentelemetry.io/collector/internal/testutil v0.167.0 h1:64YIo3L4DoSIWWlQ29z0GZlfeyMGUImSRHyVZ4solrc=
